@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeStep Navigator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="hero__eyebrow">LifeStep Navigator</p>
+        <h1>Find rehabilitation options after disability.</h1>
+        <p class="hero__subtitle">
+          Start with federal program eligibility, compare state benefits, then move through education, housing, and
+          daily benefit support.
+        </p>
+      </div>
+      <div class="hero__card">
+        <h2>Quick Start</h2>
+        <ul>
+          <li>Verify SSI, SSDI, Medicare, Medicaid, and state benefits.</li>
+          <li>Compare which states offer the strongest total package.</li>
+          <li>Continue through education, housing, and daily supports.</li>
+        </ul>
+      </div>
+    </header>
+
+    <nav class="stepper" aria-label="Rehabilitation steps">
+      <button class="stepper__btn stepper__btn--active" data-step="eligibility" type="button">
+        1. Program Eligibility
+      </button>
+      <button class="stepper__btn" data-step="education" type="button">2. Education &amp; Training</button>
+      <button class="stepper__btn" data-step="housing" type="button">3. Housing Options</button>
+      <button class="stepper__btn" data-step="benefits" type="button">4. Daily Benefits</button>
+    </nav>
+
+    <main class="content">
+      <section class="panel panel--active" id="eligibility" aria-live="polite">
+        <div class="panel__header">
+          <h2>Eligibility Starter Programs</h2>
+          <p>
+            Start with federal programs that unlock healthcare and income. Once you have that foundation, compare
+            how each state supplements those services.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>SSI (Supplemental Security Income)</h3>
+            <p>Needs-based income support for people with limited income and resources.</p>
+            <ul>
+              <li>Automatic Medicaid eligibility in most states.</li>
+              <li>State SSI supplements may raise monthly payments.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>SSDI (Social Security Disability Insurance)</h3>
+            <p>Work-history based income support for people who have paid into Social Security.</p>
+            <ul>
+              <li>Medicare eligibility after 24 months on SSDI.</li>
+              <li>Check state Disability Determination Services (DDS) timelines.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Medicare &amp; Medicaid</h3>
+            <p>Healthcare coverage that can be combined or layered depending on eligibility.</p>
+            <ul>
+              <li>Medicare for disability after SSDI waiting period.</li>
+              <li>Medicaid for low-income, long-term supports, and waivers.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>State Benefits Portals</h3>
+            <p>Every state maintains its own disability assistance programs and service hubs.</p>
+            <ul>
+              <li>Search state human services or disability services portals.</li>
+              <li>Ask for case management and benefits navigation.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="compare">
+          <h3>State Benefit Comparison Snapshot</h3>
+          <p>Use this framework to compare which state offers the strongest overall support.</p>
+          <div class="compare__grid">
+            <div>
+              <h4>Income &amp; Cash Support</h4>
+              <ul>
+                <li>SSI state supplement amounts.</li>
+                <li>State disability cash assistance programs.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Healthcare &amp; Waivers</h4>
+              <ul>
+                <li>Medicaid waiver availability and wait times.</li>
+                <li>Home- and community-based services coverage.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Quality of Life</h4>
+              <ul>
+                <li>Paratransit availability and cost.</li>
+                <li>Employment supports and caregiver services.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="compare__list">
+            <h4>Suggested State Leaders to Research</h4>
+            <div class="pill">California</div>
+            <div class="pill">Massachusetts</div>
+            <div class="pill">Minnesota</div>
+            <div class="pill">New York</div>
+            <div class="pill">Washington</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="education" aria-live="polite">
+        <div class="panel__header">
+          <h2>Education &amp; Training for Everyone</h2>
+          <p>
+            Build new skills with programs tailored for accessibility. Stack multiple supports to create a flexible
+            pathway.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Apprenticeships</h3>
+            <p>Earn while you learn through registered apprenticeship programs.</p>
+            <ul>
+              <li>Search by occupation, wage, and accessibility accommodations.</li>
+              <li>Coordinate with state apprenticeship agencies.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>College &amp; Certification</h3>
+            <p>Community colleges and universities with disability services offices.</p>
+            <ul>
+              <li>Ask about adaptive tech, note-taking, and testing supports.</li>
+              <li>Explore short-term certificate programs.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Department of Rehabilitation (DOR)</h3>
+            <p>State vocational rehabilitation benefits for training, tools, and job placement.</p>
+            <ul>
+              <li>Individualized Plan for Employment (IPE).</li>
+              <li>Support for transportation, equipment, and coaching.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="highlight">
+          <h3>Next Steps Checklist</h3>
+          <ol>
+            <li>Meet with a vocational rehabilitation counselor.</li>
+            <li>Gather medical records and accommodation documentation.</li>
+            <li>Ask each program about assistive technology funding.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="panel" id="housing" aria-live="polite">
+        <div class="panel__header">
+          <h2>Affordable &amp; Accessible Housing</h2>
+          <p>
+            Explore housing solutions beyond Section 8, including state programs, local nonprofits, and accessible
+            housing inventories.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>State Housing Programs</h3>
+            <p>State-run rental assistance, supportive housing, and accessibility grants.</p>
+            <ul>
+              <li>State housing finance agency resources.</li>
+              <li>Permanent supportive housing for high-need individuals.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Local &amp; Nonprofit Partners</h3>
+            <p>Community development organizations often run waitlists for accessible units.</p>
+            <ul>
+              <li>Independent living centers.</li>
+              <li>Faith-based and community housing providers.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Affordable Housing Search</h3>
+            <p>Use accessible housing directories and filter by income.</p>
+            <ul>
+              <li>HUD resource locator and LIHTC listings.</li>
+              <li>Ask for ADA-compliant unit availability.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="highlight">
+          <h3>Housing Prep Tips</h3>
+          <ul>
+            <li>Gather proof of disability and income documentation.</li>
+            <li>Request reasonable accommodations in writing.</li>
+            <li>Document accessibility needs for modifications.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel" id="benefits" aria-live="polite">
+        <div class="panel__header">
+          <h2>Everyday Disability Benefits</h2>
+          <p>
+            Combine national and state discounts to lower your day-to-day costs and improve mobility.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Transportation</h3>
+            <p>Reduced-fare transit, paratransit services, and travel training.</p>
+            <ul>
+              <li>Apply for ADA paratransit eligibility.</li>
+              <li>Check local ride voucher programs.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>National Discounts</h3>
+            <p>Programs that offer lower costs for utilities, connectivity, and recreation.</p>
+            <ul>
+              <li>Lifeline phone and broadband discounts.</li>
+              <li>National parks access pass.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>State &amp; Local Benefits</h3>
+            <p>State tax exemptions, property relief, and utility assistance.</p>
+            <ul>
+              <li>State disability parking placards.</li>
+              <li>Utility bill relief and energy assistance.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="highlight">
+          <h3>Personalize Your Plan</h3>
+          <p>
+            Keep a benefits binder with application dates, contact names, and renewal deadlines so you never miss
+            a support you qualify for.
+          </p>
+        </div>
+      </section>
+
+      <div class="pager" aria-label="Step navigation">
+        <button class="pager__btn" data-action="prev" type="button">Back</button>
+        <button class="pager__btn pager__btn--primary" data-action="next" type="button">Next</button>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>
+        LifeStep Navigator is a planning companion. Confirm eligibility with official federal and state agencies.
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
